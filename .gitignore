@@ -1,2 +1,9 @@
 .venv
 venv
+*.h5
+_cross/
+_fist/
+_palm/
+_thumbsdown/
+_thumbsup/
+mediapipe/__pycache__/
